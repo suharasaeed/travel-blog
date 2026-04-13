@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #0f172a;
+    color: white;
+}
+
+header {
+    background: linear-gradient(to right, #22c55e, #06b6d4);
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    background-color: #1e293b;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+}
+
+section {
+    padding: 30px;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #1e293b;
+    padding: 15px;
+    width: 200px;
+    border-radius: 10px;
+}
+
+.gallery {
+    display: flex;
+    gap: 15px;
+}
+
+.gallery img {
+    width: 200px;
+}
+
+footer {
+    background-color: #1e293b;
+    text-align: center;
+    padding: 10px;
+}
+nav a:hover {
+    color: #22c55e;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
